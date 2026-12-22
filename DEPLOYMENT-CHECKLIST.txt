@@ -1,0 +1,10 @@
+SKILLPLAY ARCADE 2.0 DEPLOYMENT CHECKLIST
+
+1. Extract this ZIP.
+2. Confirm index.html, styles.css and app.js are together in the same folder.
+3. Open index.html locally and test all ten games.
+4. Upload the complete folder contents to Cloudflare static assets.
+5. Verify the homepage, each game, mobile layout and local score persistence.
+6. Keep the existing working deployment until the new version has been verified.
+
+No build command is required.

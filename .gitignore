@@ -1,0 +1,18 @@
+# Cloudflare temporary files
+.wrangler/
+
+# Node dependencies
+node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+
+# Logs and operating-system files
+*.log
+.DS_Store
+Thumbs.db
+wrangler.jsonc.txt
